@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+whisper
+transformers
+datasets
+torch
+pyarrow
+scikit-learn
+pandas
+matplotlib
+gtts
+pydub
+python-multipart
+pydantic-settings
